@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "576534631316",
+    "project_id": "demoaichat-73c8a",
+    "storage_bucket": "demoaichat-73c8a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:576534631316:android:7d711eab1bb7fe4c2db581",
+        "android_client_info": {
+          "package_name": "com.dqitech.demo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6KAFMXqzU0HO1MehgBIVDR7VS5ZAb3Ns"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
